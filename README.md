@@ -16,6 +16,36 @@ Como as mudanças climáticas, os eventos meteorológicos extremos e as condiç�
 - Explorar diferenças regionais por meio de mapas interativos.
 - Aplicar técnicas de análise estatística e séries temporais.
 
+## Visualizações do projeto
+
+### Panorama Agro 2026
+
+Visão executiva das estimativas de safra, tendências
+produtivas e principais pontos de atenção.
+
+![Panorama Agro 2026](assets/images/panorama-agro-2026.png)
+
+### Produção agrícola e mapa interativo
+
+Análise geográfica dos indicadores agrícolas
+das unidades federativas brasileiras.
+
+![Produção agrícola](assets/images/producao-agricola.png)
+
+### Ciência de Dados e séries temporais
+
+Aplicação exploratória do Prophet para previsão
+de precipitação e avaliação do desempenho preditivo.
+
+![Ciência de Dados](assets/images/ciencia-de-dados.png)
+
+### Auditoria e qualidade dos dados
+
+Validação da consistência, cobertura meteorológica
+e confiabilidade das informações analisadas.
+
+![Qualidade dos dados](assets/images/qualidade-dados.png)
+
 ## Tecnologias
 
 Python, Pandas, NumPy, Plotly, Prophet, Google Colab, HTML5, CSS3, JavaScript e GitHub Pages.
